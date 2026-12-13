@@ -7,3 +7,5 @@ There doesn't seem to be a way to "select all and add to my library" when search
 I should probably add versions based on series and author.
 
 NB: Neither Calibre nor Calibre-Web-NG should be active when running this, since it modifies their databases directly. app.db is from CW-NG and metadata.db is from Calibre, if you've got a Calibre desktop instance pointed at the merged library (which probably you shouldn't).
+
+My use case for this is to use the Library.{foldername} tags added by the merge_libraries script to populate the user libraries for the users whose libraries were merged, so they start off just seeing what was in their own library but can add from the global catalog as desired. (Or have me run this again with a new tag if there's something else that can be bulk-added.)
