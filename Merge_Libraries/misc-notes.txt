@@ -1,0 +1,6 @@
+To find what source I tagged a book with:
+
+grep 'user_metadata:#source' metadata.opf  | perl -pe 's/.*#value#.*?: (.*?), &quot.*/\1/;s/&quot;//g;'
+
+Should probably turn this into an actual tag, like "Source.#value#" or
+something.
